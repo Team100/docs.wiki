@@ -1,7 +1,7 @@
 Welcome to the docs wiki!
 
 To learn how to edit this stuff, [look here](https://docs.github.com/en/communities/documenting-your-project-with-wikis/editing-wiki-content)
-and then click the little button in the upper right.
+and then click the little "edit" or "new page" button in the upper right.
 
 Topics we could cover:
 
